@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:elevation="4dp">
+ <!--       <Button
+            android:layout_marginTop="1dp"
+            android:id="@+id/popupEdit"
+            android:layout_width="87dp"
+            android:layout_height="40dp"
+            android:layout_marginLeft="2dp"
+            android:background="@color/white"
+            android:text="编辑"
+            android:textSize="15dp"
+            android:textColor="@color/colorMaterialGrey700"/>-->
+
+    <Button
+        android:id="@+id/popupDelete"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:text="删除"
+        android:textSize="15dp"
+        android:textColor="@color/colorMaterialGrey700"
+        android:background="@color/white"
+        />
+
+</LinearLayout>
+

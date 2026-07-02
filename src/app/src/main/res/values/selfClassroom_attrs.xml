@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="SelfClassroom">
+        <attr name="self_classroom_num" format="string"/>
+        <attr name="self_classroom_subject" format="string"/>
+        <attr name="self_classroom_percentage" format="float"/>
+    </declare-styleable>
+</resources>

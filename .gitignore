@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Android / Gradle
+.gradle/
+build/
+local.properties
+.externalNativeBuild/
+.cxx/
+
+# Android Studio
+.idea/
+*.iml
+captures/
+
+# Build artifacts
+*.apk
+*.ap_
+*.dex
+
+# Logs
+*.log
+

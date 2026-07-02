@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">去哪儿自习</string>
+    <string name="title_activity_login">Sign in</string>
+
+    <!-- Strings related to login -->
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password (optional)</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="error_invalid_email">This email address is invalid</string>
+    <string name="error_invalid_password">This password is too short</string>
+    <string name="error_incorrect_password">This password is incorrect</string>
+    <string name="error_field_required">This field is required</string>
+    <string name="permission_rationale">"Contacts permissions are needed for providing email
+        completions."</string>
+    <string name="transition_image">transition_image</string>
+
+    <string name="defClassroomNum">000</string>
+    <string name="defClassroomSubject">没课</string>
+    <string name="title_activity_write_comment1">activity_write_comment1</string>
+
+    <string name="personAlertHintName">您想要什么用户名</string>
+    <string name="personAlertHintMajor">您的专业是？</string>
+    <string name="personAlertHintSpecial">您的特长是什么？</string>
+    <string name="personAlertHintIntroduce">自我介绍</string>
+</resources>

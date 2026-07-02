@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.v7.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:cardCornerRadius="5dp"
+    android:padding="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center"
+        android:orientation="vertical">
+        <!--    把整个楼层水平分为4层，再每一层分成不同的教室-->
+        <!--        第一层        -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+
+                <com.example.cuistar.test1.SelfClassroom
+                    android:id="@+id/room_102"
+                    android:layout_width="0dp"
+                    android:layout_height="86dp"
+                    android:layout_weight="1.00"
+                    app:self_classroom_num="102"/>
+
+                <com.example.cuistar.test1.SelfClassroom
+                    android:id="@+id/room_103"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    app:self_classroom_num="103" />
+
+                <com.example.cuistar.test1.SelfClassroom
+                    android:id="@+id/room_104"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    app:self_classroom_num="104" />
+
+                <com.example.cuistar.test1.SelfClassroom
+                    android:id="@+id/room_106"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    app:self_classroom_num="106" />
+
+                <com.example.cuistar.test1.SelfClassroom
+                    android:id="@+id/room_107"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    app:self_classroom_num="107" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1">
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="0.4"
+                    android:background="@color/white" />
+
+
+                <com.example.cuistar.test1.SelfClassroom
+                    android:id="@+id/room_101"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    app:self_classroom_num="101" />
+
+                <com.example.cuistar.test1.SelfClassroom
+                    android:id="@+id/room_105"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    app:self_classroom_num="105" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@color/white" />
+
+                <com.example.cuistar.test1.SelfClassroom
+                    android:id="@+id/room_108"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    app:self_classroom_num="108" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="0.5"
+                    android:background="@color/white" />
+            </LinearLayout>
+        </LinearLayout>
+
+
+        <!--        第二层        -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1.2"
+            android:orientation="horizontal">
+
+            <!-- 推荐自习室 -->
+            <RelativeLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="2"
+                android:layout_margin="30dp">
+                <Button
+                    android:id="@+id/first_go_to_study"
+                    android:textSize="14sp"
+                    android:text="我要上自习"
+                    android:layout_centerHorizontal="true"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginBottom="40dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@color/WhiteSmoke"
+
+                    android:elevation="4dp"/>
+            </RelativeLayout>
+
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <com.example.cuistar.test1.SelfClassroom
+                    android:id="@+id/room_109"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    app:self_classroom_num="109" />
+
+                <com.example.cuistar.test1.SelfClassroom
+                    android:id="@+id/room_110"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    app:self_classroom_num="110" />
+
+            </LinearLayout>
+        </LinearLayout>
+
+
+        <!--        第四层        -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1">
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="0.4"
+                    android:background="@color/white" />
+
+                <com.example.cuistar.test1.SelfClassroom
+                    android:id="@+id/room_116"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    app:self_classroom_num="116" />
+
+                <com.example.cuistar.test1.SelfClassroom
+                    android:id="@+id/room_115"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    app:self_classroom_num="115" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@color/white" />
+
+                <com.example.cuistar.test1.SelfClassroom
+                    android:id="@+id/room_111"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    app:self_classroom_num="111" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="0.5" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1">
+
+
+                <com.example.cuistar.test1.SelfClassroom
+                    android:id="@+id/room_118"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    app:self_classroom_num="118" />
+
+
+                <com.example.cuistar.test1.SelfClassroom
+                    android:id="@+id/room_117"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    app:self_classroom_num="117" />
+
+                <com.example.cuistar.test1.SelfClassroom
+                    android:id="@+id/room_114"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    app:self_classroom_num="114" />
+
+                <com.example.cuistar.test1.SelfClassroom
+                    android:id="@+id/room_113"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    app:self_classroom_num="113" />
+
+                <com.example.cuistar.test1.SelfClassroom
+                    android:id="@+id/room_112"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    app:self_classroom_num="112" />
+            </LinearLayout>
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+</android.support.v7.widget.CardView>

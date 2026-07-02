@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+    <litepal>
+    <dbname value="myTest">
+        <version value="1"></version>
+    </dbname>
+
+    <list>
+        <mapping class="com.example.cuistar.test1.bean.Exam"></mapping>
+    </list>
+    <list>
+        <mapping class="com.example.cuistar.test1.bean.PlanItem"></mapping>
+    </list>
+
+</litepal>
