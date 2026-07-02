@@ -18,6 +18,8 @@ captures/
 *.ap_
 *.dex
 
+# Archived APK binaries
+!release/*.apk
+
 # Logs
 *.log
-
